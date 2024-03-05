@@ -1,4 +1,4 @@
-**Última actualización:** _14 de febrero de 2024_
+**Última actualización:** _05 de Marzo de 2024_
 
 **Enlaces útiles:**
 **- [Inicio](https://github.com/Codecr-ft/TurnoGen/wiki/Inicio)**
